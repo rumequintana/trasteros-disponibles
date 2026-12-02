@@ -1,0 +1,882 @@
+[
+  {
+    "fase": "A",
+    "numero": 1,
+    "s_util": 4.31,
+    "sczc": 6.46,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 2,
+    "s_util": 4.29,
+    "sczc": 6.46,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 3,
+    "s_util": 4.29,
+    "sczc": 6.39,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.2,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 4,
+    "s_util": 4.28,
+    "sczc": 6.42,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 5,
+    "s_util": 4.26,
+    "sczc": 6.42,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 6,
+    "s_util": 4.29,
+    "sczc": 6.42,
+    "precio": 12350,
+    "estado": "V",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 7,
+    "s_util": 4.29,
+    "sczc": 6.42,
+    "precio": 10440,
+    "estado": "V",
+    "tarifa_m2": 13.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 8,
+    "s_util": 8.89,
+    "sczc": 12.75,
+    "precio": 15210,
+    "estado": "V",
+    "tarifa_m2": 10,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 9,
+    "s_util": 5.55,
+    "sczc": 8.33,
+    "precio": 12750,
+    "estado": "V",
+    "tarifa_m2": 11.9,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 10,
+    "s_util": 4.1,
+    "sczc": 6.26,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 11,
+    "s_util": 5.46,
+    "sczc": 8.21,
+    "precio": 12750,
+    "estado": "V",
+    "tarifa_m2": 12.0,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 12,
+    "s_util": 4.28,
+    "sczc": 6.34,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 13,
+    "s_util": 6.12,
+    "sczc": 9.05,
+    "precio": 12750,
+    "estado": "R",
+    "tarifa_m2": 11.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 14,
+    "s_util": 4.2,
+    "sczc": 6.34,
+    "precio": 10950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 15,
+    "s_util": 3.64,
+    "sczc": 5.67,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.7,
+    "alq_est": 80
+  },
+  {
+    "fase": "A",
+    "numero": 16,
+    "s_util": 4.2,
+    "sczc": 6.34,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 17,
+    "s_util": 5.51,
+    "sczc": 8.4,
+    "precio": 10000,
+    "estado": "R",
+    "tarifa_m2": 11.8,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 18,
+    "s_util": 4.1,
+    "sczc": 6.34,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 19,
+    "s_util": 4.84,
+    "sczc": 7.37,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 12.6,
+    "alq_est": 95
+  },
+  {
+    "fase": "A",
+    "numero": 20,
+    "s_util": 4.07,
+    "sczc": 6.26,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 21,
+    "s_util": 4.86,
+    "sczc": 7.37,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 12.6,
+    "alq_est": 95
+  },
+  {
+    "fase": "A",
+    "numero": 22,
+    "s_util": 4.22,
+    "sczc": 7.04,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 12.8,
+    "alq_est": 90
+  },
+  {
+    "fase": "A",
+    "numero": 23,
+    "s_util": 9.41,
+    "sczc": 13.93,
+    "precio": 15950,
+    "estado": "V",
+    "tarifa_m2": 10,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 24,
+    "s_util": 3.9,
+    "sczc": 6.24,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 25,
+    "s_util": 3.92,
+    "sczc": 6.24,
+    "precio": 10950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 26,
+    "s_util": 3.92,
+    "sczc": 6.24,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 27,
+    "s_util": 3.91,
+    "sczc": 6.24,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 28,
+    "s_util": 3.92,
+    "sczc": 6.24,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 29,
+    "s_util": 3.92,
+    "sczc": 6.24,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 30,
+    "s_util": 6.66,
+    "sczc": 10.29,
+    "precio": 15950,
+    "estado": "V",
+    "tarifa_m2": 10.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 31,
+    "s_util": 4.23,
+    "sczc": 6.26,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 32,
+    "s_util": 3.8,
+    "sczc": 5.95,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.6,
+    "alq_est": 80
+  },
+  {
+    "fase": "A",
+    "numero": 33,
+    "s_util": 4.28,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 34,
+    "s_util": 3.86,
+    "sczc": 6.04,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.5,
+    "alq_est": 80
+  },
+  {
+    "fase": "A",
+    "numero": 35,
+    "s_util": 4.29,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 36,
+    "s_util": 4.01,
+    "sczc": 6.04,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 37,
+    "s_util": 4.29,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 38,
+    "s_util": 4.01,
+    "sczc": 6.04,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 39,
+    "s_util": 4.29,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 40,
+    "s_util": 4.01,
+    "sczc": 6.04,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 41,
+    "s_util": 4.23,
+    "sczc": 6.26,
+    "precio": 12950,
+    "estado": "R",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "A",
+    "numero": 42,
+    "s_util": 4.14,
+    "sczc": 6.43,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.2,
+    "alq_est": 85
+  },
+  {
+    "fase": "A",
+    "numero": 43,
+    "s_util": 3.56,
+    "sczc": 5.57,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.8,
+    "alq_est": 75
+  },
+  {
+    "fase": "B",
+    "numero": 1,
+    "s_util": 3.87,
+    "sczc": 6,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 2,
+    "s_util": 3.69,
+    "sczc": 6,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 3,
+    "s_util": 3.92,
+    "sczc": 6,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 4,
+    "s_util": 3.79,
+    "sczc": 6,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.5,
+    "alq_est": 80
+  },
+  {
+    "fase": "B",
+    "numero": 5,
+    "s_util": 3.91,
+    "sczc": 6,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.5,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 6,
+    "s_util": 7.96,
+    "sczc": 12.22,
+    "precio": 15950,
+    "estado": "V",
+    "tarifa_m2": 10,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 7,
+    "s_util": 4.43,
+    "sczc": 6.79,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.0,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 8,
+    "s_util": 3.57,
+    "sczc": 5.65,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.8,
+    "alq_est": 80
+  },
+  {
+    "fase": "B",
+    "numero": 9,
+    "s_util": 4.04,
+    "sczc": 6.25,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 10,
+    "s_util": 3.88,
+    "sczc": 5.95,
+    "precio": 12500,
+    "estado": "V",
+    "tarifa_m2": 13.6,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 11,
+    "s_util": 4.13,
+    "sczc": 6.25,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 12,
+    "s_util": 3.2,
+    "sczc": 5.08,
+    "precio": 10000,
+    "estado": "R",
+    "tarifa_m2": 14.2,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 13,
+    "s_util": 4.13,
+    "sczc": 6.25,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 14,
+    "s_util": 2.97,
+    "sczc": 4.56,
+    "precio": 8600,
+    "estado": "",
+    "tarifa_m2": 14.5,
+    "alq_est": 65
+  },
+  {
+    "fase": "B",
+    "numero": 15,
+    "s_util": 4.13,
+    "sczc": 6.25,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 16,
+    "s_util": 2.06,
+    "sczc": 3.33,
+    "precio": 7000,
+    "estado": "",
+    "tarifa_m2": 15.4,
+    "alq_est": 50
+  },
+  {
+    "fase": "B",
+    "numero": 17,
+    "s_util": 4.06,
+    "sczc": 6.17,
+    "precio": 11950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 18,
+    "s_util": 5.85,
+    "sczc": 8.55,
+    "precio": 14500,
+    "estado": "V",
+    "tarifa_m2": 11.7,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 19,
+    "s_util": 4.04,
+    "sczc": 6.17,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 20,
+    "s_util": 4.29,
+    "sczc": 6.65,
+    "precio": 11500,
+    "estado": "V",
+    "tarifa_m2": 13.1,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 21,
+    "s_util": 3.98,
+    "sczc": 6.17,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 22,
+    "s_util": 3.73,
+    "sczc": 5.76,
+    "precio": 10500,
+    "estado": "V",
+    "tarifa_m2": 13.7,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 23,
+    "s_util": 4.08,
+    "sczc": 6.17,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 24,
+    "s_util": 9.16,
+    "sczc": 14.05,
+    "precio": 14000,
+    "estado": "V",
+    "tarifa_m2": 10,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 25,
+    "s_util": 3.92,
+    "sczc": 6.33,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 26,
+    "s_util": 3.92,
+    "sczc": 6.33,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 27,
+    "s_util": 3.92,
+    "sczc": 6.33,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 28,
+    "s_util": 3.92,
+    "sczc": 6.33,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 29,
+    "s_util": 3.92,
+    "sczc": 6.33,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "B",
+    "numero": 30,
+    "s_util": 7.35,
+    "sczc": 11.42,
+    "precio": 15950,
+    "estado": "V",
+    "tarifa_m2": 10,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 31,
+    "s_util": 4,
+    "sczc": 6.25,
+    "precio": 10000,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 32,
+    "s_util": 3.84,
+    "sczc": 6.03,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.5,
+    "alq_est": 80
+  },
+  {
+    "fase": "B",
+    "numero": 33,
+    "s_util": 4,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.3,
+    "alq_est": 85
+  },
+  {
+    "fase": "B",
+    "numero": 34,
+    "s_util": 3.84,
+    "sczc": 6.12,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 35,
+    "s_util": 4.19,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 36,
+    "s_util": 3.96,
+    "sczc": 6.12,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.4,
+    "alq_est": 80
+  },
+  {
+    "fase": "B",
+    "numero": 37,
+    "s_util": 4.77,
+    "sczc": 7.14,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 12.7,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 38,
+    "s_util": 4,
+    "sczc": 6.12,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 39,
+    "s_util": 4.07,
+    "sczc": 6.34,
+    "precio": 10950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 40,
+    "s_util": 3.93,
+    "sczc": 6.12,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.4,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 41,
+    "s_util": 4.19,
+    "sczc": 6.34,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.3,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 42,
+    "s_util": 4.47,
+    "sczc": 6.76,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.0,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 43,
+    "s_util": 3.78,
+    "sczc": 5.95,
+    "precio": 12950,
+    "estado": "V",
+    "tarifa_m2": 13.6,
+    "alq_est": 0
+  },
+  {
+    "fase": "B",
+    "numero": 44,
+    "s_util": 3.33,
+    "sczc": 5.39,
+    "precio": 12950,
+    "estado": "",
+    "tarifa_m2": 13.9,
+    "alq_est": 75
+  },
+  {
+    "fase": "B",
+    "numero": 45,
+    "s_util": 3.52,
+    "sczc": 5.65,
+    "precio": 10950,
+    "estado": "",
+    "tarifa_m2": 13.8,
+    "alq_est": 80
+  }
+]
